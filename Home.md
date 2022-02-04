@@ -1,15 +1,21 @@
-Welcome to the TOS-on-X86 wiki!
-Source: http://tos.sfsu.edu/slides/06-debugging.pdf
+# TOS-on-X86 The Train Operating System
+This is the final project of the Advanced Operating System Course at SFSU.
+At the end of this course, I was able to
+- apply my knowledge of operating system to build my own OS.
+- learn about PC architecture
+- learn the basics of the Intel x86 CPU
+- Learn how to program I/O devices.
 
-Compile TOS with test cases enabled. 
+## Details of the project:
+Compile TOS with test cases using the following command 
 cd ~/tos 
 make tests 
 
-Run the TOS Test Center (TTC) 
+## Run the TOS Test Center (TTC) 
 Make sure .bochsrc includes the line: 
 com2: enabled=1, mode=socket, dev=localhost:8899 
 
-Launch TTC with:  
+## Launch TTC with:  
 java -jar ttc.jar 
 Start (or re-start) Bochs  
 
